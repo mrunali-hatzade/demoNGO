@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demo NGO is a non-profit organization dedicated to global reforestation, providing clean drinking water, and teaching sustainable agriculture to empower communities.">
+  <title>Demo NGO | Reforestation, Clean Water & Sustainable Farming NGO</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Elements for Ambient Animation -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Header Navigation -->
+  <header id="main-header" class="header-glass scroll-trigger">
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="logo-text">Demo<span> NGO</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">Mission</a></li>
+          <li><a href="#transparency" class="nav-link">Transparency</a></li>
+          <li><a href="#projects" class="nav-link">Initiatives</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#join" class="nav-link">Join Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle light and dark theme">
+          <!-- Sun Icon (visible in dark mode) -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon (visible in light mode) -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Action -->
+        <button id="donate-btn-header" class="btn btn-primary pulse-effect">Donate Now</button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button id="mobile-menu-trigger" class="hamburger-btn" aria-label="Open mobile menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-over Drawer Navigation -->
+  <div id="mobile-menu" class="mobile-menu-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="logo-text">Demo<span> NGO</span></span>
+      </div>
+      <button id="mobile-menu-close" class="close-btn" aria-label="Close mobile menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">Our Mission</a></li>
+        <li><a href="#transparency" class="mobile-nav-link">Transparency</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Initiatives</a></li>
+        <li><a href="#events" class="mobile-nav-link">Events</a></li>
+        <li><a href="#join" class="mobile-nav-link">Join Us</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Get In Touch</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <button id="donate-btn-mobile" class="btn btn-primary w-full">Donate Now</button>
+      </div>
+    </nav>
+  </div>
+  <div id="mobile-menu-backdrop" class="drawer-backdrop"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content reveal-on-scroll">
+          <div class="badge-tag">
+            <span class="pulse-dot"></span>
+            Registered 501(c)(3) Non-Profit Organization
+          </div>
+          <h1 class="hero-title">Empowering Communities, <br><span class="gradient-text">Restoring Our Planet</span></h1>
+          <p class="hero-description">
+            Demo NGO is dedicated to sustainable ecological restoration. We plant native forests, construct clean water filtration systems, and train rural families in resilient agriculture worldwide.
+          </p>
+          <div class="hero-actions">
+            <button id="hero-cta-donate" class="btn btn-primary btn-lg pulse-effect">Join Our Mission</button>
+            <a href="#projects" class="btn btn-secondary btn-lg">Explore Campaigns</a>
+          </div>
+        </div>
+
+        <!-- Live Dashboard Counters -->
+        <div class="hero-dashboard reveal-on-scroll delay-200">
+          <div class="glass-card dashboard-card">
+            <div class="dash-bg-pattern"></div>
+            <h3 class="dashboard-title">Our Impact To Date</h3>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-icon-wrapper text-emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/>
+                  </svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-number" id="stat-trees" data-target="1240580">0</span>
+                  <span class="stat-label">Trees Planted</span>
+                </div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-icon-wrapper text-blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  </svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-number" id="stat-water" data-target="840000">0</span>
+                  <span class="stat-label">Liters Clean Water Provided</span>
+                </div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-icon-wrapper text-amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                    <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                    <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                  </svg>
+                </div>
+                <div class="stat-info">
+                  <span class="stat-number" id="stat-families" data-target="45000">0</span>
+                  <span class="stat-label">Families Sustained</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Campaign status bar -->
+            <div class="campaign-progress-container">
+              <div class="campaign-progress-meta">
+                <span class="progress-tag">Active Funding Round</span>
+                <span class="progress-pct">82% Achieved</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill" style="width: 82%"></div>
+              </div>
+              <p class="progress-subtitle">Goal: ₹8,50,00,000 to construct 50 new solar water pumps this season.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-divider">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Mission Sections -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">What We Stand For</span>
+          <h2 class="section-title">Our Three Core Pillars</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            Our initiatives are built on sustainability, transparent local operations, and generating immediate, measurable impact.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Card 1: Reforestation -->
+          <div class="glass-card pillar-card reveal-on-scroll">
+            <div class="pillar-icon-outer text-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2 15.3 15.3 0 0 1 4-10z"/>
+                <path d="M12 14v8"/>
+                <path d="M9 18h6"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Ecological Reforestation</h3>
+            <p class="pillar-desc">
+              We plant indigenous tree species in degraded rainforests and dry areas. By rebuilding critical soil layers and restoring local biosystems, we fight global carbon emissions and protect native wildlife.
+            </p>
+            <a href="#projects" class="pillar-link" data-filter="forestry">
+              View active forestry projects
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Card 2: Clean Water -->
+          <div class="glass-card pillar-card reveal-on-scroll delay-100">
+            <div class="pillar-icon-outer text-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Clean Water Access</h3>
+            <p class="pillar-desc">
+              Water is foundational. We install long-lasting solar water pumps and rainwater filtration tanks. Each system is maintained locally, supplying villages with drinkable water and clean sanitation solutions.
+            </p>
+            <a href="#projects" class="pillar-link" data-filter="water">
+              View active water projects
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Card 3: Eco-Farming -->
+          <div class="glass-card pillar-card reveal-on-scroll delay-200">
+            <div class="pillar-icon-outer text-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.25a.75.75 0 0 0-1.5 0v3a.75.75 0 0 0 1.5 0v-3zM12 18.75a.75.75 0 0 0-1.5 0v3a.75.75 0 0 0 1.5 0v-3zM21.75 12a.75.75 0 0 0 0-1.5h-3a.75.75 0 0 0 0 1.5h3zM5.25 12a.75.75 0 0 0 0-1.5h-3a.75.75 0 0 0 0 1.5h3zM18.9 5.1a.75.75 0 0 0-1.06 1.06l2.12 2.12a.75.75 0 0 0 1.06-1.06L18.9 5.1zM4.04 17.84a.75.75 0 0 0-1.06 1.06l2.12 2.12a.75.75 0 0 0 1.06-1.06l-2.12-2.12zM18.9 18.9a.75.75 0 0 0-1.06-1.06l-2.12 2.12a.75.75 0 0 0 1.06 1.06l2.12-2.12zM4.04 6.16a.75.75 0 0 0-1.06-1.06L5.1 7.22a.75.75 0 0 0 1.06-1.06L4.04 6.16z"/>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Sustainable Farming</h3>
+            <p class="pillar-desc">
+              We empower rural families with permaculture seed kits and training on eco-friendly farming practices. By improving agricultural crop yields without toxic fertilizers, we secure food supply and generate livelihoods.
+            </p>
+            <a href="#projects" class="pillar-link" data-filter="agriculture">
+              View active farming projects
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Calculator Section -->
+    <section id="calculator" class="calculator-section bg-surface-overlay">
+      <div class="container">
+        <div class="calc-wrapper">
+          <div class="calc-info reveal-on-scroll">
+            <span class="section-subtitle">Real-time Visualization</span>
+            <h2 class="section-title text-left">See the Impact of Your Contribution</h2>
+            <p class="section-description text-left">
+              Transparency is at the heart of Demo NGO. Use our live interactive simulator to see how directly your donation amount transforms into life-changing ecological and community assistance.
+            </p>
+            
+            <div class="calc-slider-box">
+              <div class="slider-header">
+                <span class="slider-label">Donation Amount</span>
+                <span class="slider-value" id="calc-amount-display">₹2,500</span>
+              </div>
+              <input type="range" min="10" max="500" value="50" step="5" class="custom-slider" id="donation-slider" aria-label="Donation amount slider">
+              <div class="slider-ranges">
+                <span>₹500</span>
+                <span>₹5,000</span>
+                <span>₹12,500</span>
+                <span>₹25,000</span>
+              </div>
+            </div>
+
+            <button id="calc-donate-trigger" class="btn btn-primary btn-lg pulse-effect mt-6">Fund This Impact Now</button>
+          </div>
+
+          <div class="calc-visual reveal-on-scroll delay-200">
+            <div class="glass-card calc-result-card">
+              <h3 class="result-card-title">Your Donation Funds:</h3>
+              <div class="result-items-stack">
+                
+                <div class="result-item">
+                  <div class="result-item-icon text-emerald">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8C8 10 5.9 16.17 3.82 19.11M3.82 19.11C5 20.5 6.5 21 8.5 21c3.87 0 7-3.13 7-7 0-4-3-8-8.5-8C4.14 6 2 7.5 2 10.5c0 1.46.5 2.87 1.82 3.61"/><path d="M12 2C12 2 7 8 7 13a5 5 0 0 0 10 0c0-5-5-11-5-11z"/></svg>
+                  </div>
+                  <div class="result-item-details">
+                    <span class="result-count" id="calc-trees-count">10</span>
+                    <span class="result-desc">Native trees planted and nurtured in dry areas</span>
+                  </div>
+                </div>
+
+                <div class="result-item">
+                  <div class="result-item-icon text-blue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C12 2 5 10 5 15a7 7 0 0 0 14 0c0-5-7-13-7-13z"/></svg>
+                  </div>
+                  <div class="result-item-details">
+                    <span class="result-count" id="calc-water-count">250</span>
+                    <span class="result-desc">Liters of clean drinking water generated and filtered</span>
+                  </div>
+                </div>
+
+                <div class="result-item">
+                  <div class="result-item-icon text-amber">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V11"/><path d="M12 11C12 11 7 8 7 4c0 0 5 1 5 7z"/><path d="M12 11C12 11 17 8 17 4c0 0-5 1-5 7z"/><path d="M9 22h6"/></svg>
+                  </div>
+                  <div class="result-item-details">
+                    <span class="result-count" id="calc-seeds-count">5</span>
+                    <span class="result-desc">Sustainable crop and training kits delivered to farmers</span>
+                  </div>
+                </div>
+
+              </div>
+              <div class="result-footer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shield-icon"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"/></svg>
+                <span>100% of donation goes directly to field projects.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparency Section -->
+    <section id="transparency" class="transparency-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Our Accountability</span>
+          <h2 class="section-title">Annual Reports & Financial Transparency</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            Demo NGO is committed to complete operational transparency. We direct the vast majority of all funding directly into ground campaigns.
+          </p>
+        </div>
+
+        <div class="transparency-layout">
+          <!-- Allocation Chart Visual -->
+          <div class="transparency-chart-box reveal-on-scroll">
+            <div class="glass-card chart-card">
+              <h3 class="chart-title">Fund Allocation Breakdown</h3>
+              <div class="chart-container-visual">
+                <div class="allocation-bar-item">
+                  <div class="bar-meta">
+                    <span>Field Campaigns & Materials</span>
+                    <span class="pct font-bold text-emerald">85%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill bg-emerald" style="width: 0%" data-width="85%"></div>
+                  </div>
+                </div>
+
+                <div class="allocation-bar-item mt-4">
+                  <div class="bar-meta">
+                    <span>Community Training & Livelihoods</span>
+                    <span class="pct font-bold text-blue">10%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill bg-blue" style="width: 0%" data-width="10%"></div>
+                  </div>
+                </div>
+
+                <div class="allocation-bar-item mt-4">
+                  <div class="bar-meta">
+                    <span>Administration & Support Ops</span>
+                    <span class="pct font-bold text-muted">5%</span>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill bg-grey" style="width: 0%" data-width="5%"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="chart-footnote mt-4">
+                * Based on independent audit figures for fiscal year ended December 2025.
+              </p>
+            </div>
+          </div>
+
+          <!-- Annual Report Cards -->
+          <div class="transparency-reports reveal-on-scroll delay-200">
+            <div class="glass-card report-download-card">
+              <div class="report-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="report-details">
+                <h3>2025 Annual Impact Report</h3>
+                <p>Read about our global achievements, reforestation details, and full operational breakdowns.</p>
+                <button class="btn btn-secondary mt-2 report-download-btn" data-report="2025 Impact Report">
+                  Download PDF
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="download-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="glass-card report-download-card mt-6">
+              <div class="report-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="report-details">
+                <h3>Financial Audit Certificate</h3>
+                <p>Fully statement from third-party certified auditors verifying account ledger transparency.</p>
+                <button class="btn btn-secondary mt-2 report-download-btn" data-report="2025 Auditor Statement">
+                  Download PDF
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="download-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Campaigns Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Our Work</span>
+          <h2 class="section-title">Active Projects</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            Explore our current field programs. Filter by category to see details of our ground operations.
+          </p>
+        </div>
+
+        <!-- Filters Menu -->
+        <div class="filter-wrapper reveal-on-scroll">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-target="all">All Initiatives</button>
+            <button class="filter-btn" data-target="forestry">Forestry</button>
+            <button class="filter-btn" data-target="water">Clean Water</button>
+            <button class="filter-btn" data-target="agriculture">Sustainable Ag</button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal-on-scroll" data-category="forestry">
+            <div class="project-img-container">
+              <img src="assets/reforestation.png" alt="Reforestation Campaign" class="project-img" loading="lazy">
+              <span class="project-badge text-emerald">Forestry</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Amazon Basin Reforestation</h3>
+              <p class="project-desc">
+                Replanting depleted areas of the rainforest to restore essential biodiversity. We source native canopy tree species and employ local wardens to protect and document sapling growth rates.
+              </p>
+              <div class="project-progress">
+                <div class="progress-details">
+                  <span>₹1,57,59,000 raised</span>
+                  <span>74% of ₹2,12,50,000 goal</span>
+                </div>
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill bg-emerald" style="width: 74%"></div>
+                </div>
+              </div>
+              <button class="btn btn-secondary w-full project-donate-action" data-amount="100">Donate to this Campaign</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal-on-scroll delay-100" data-category="water">
+            <div class="project-img-container">
+              <img src="assets/clean_water.png" alt="Clean Water Well Pump" class="project-img" loading="lazy">
+              <span class="project-badge text-blue">Clean Water</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Sahara Oasis Clean Water</h3>
+              <p class="project-desc">
+                Constructing robust solar-powered deep water pumps in arid rural areas. This campaign creates community clean water hubs, reducing diseases and freeing up time for kids to attend schools.
+              </p>
+              <div class="project-progress">
+                <div class="progress-details">
+                  <span>₹3,23,00,000 raised</span>
+                  <span>95% of ₹3,40,00,000 goal</span>
+                </div>
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill bg-blue" style="width: 95%"></div>
+                </div>
+              </div>
+              <button class="btn btn-secondary w-full project-donate-action" data-amount="150">Donate to this Campaign</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal-on-scroll delay-200" data-category="agriculture">
+            <div class="project-img-container">
+              <img src="assets/eco_farming.png" alt="Sustainable Agricultural Fields" class="project-img" loading="lazy">
+              <span class="project-badge text-amber">Agriculture</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Permaculture Training Program</h3>
+              <p class="project-desc">
+                Providing local farming groups with non-GMO organic seeds, eco-friendly farming equipment, and long-term agricultural coaching to establish resilient, self-sufficient food reserves.
+              </p>
+              <div class="project-progress">
+                <div class="progress-details">
+                  <span>₹80,75,000 raised</span>
+                  <span>63% of ₹1,27,50,000 goal</span>
+                </div>
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill bg-amber" style="width: 63%"></div>
+                </div>
+              </div>
+              <button class="btn btn-secondary w-full project-donate-action" data-amount="50">Donate to this Campaign</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section bg-surface-overlay">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Get Involved In Person</span>
+          <h2 class="section-title">Upcoming Outreach Events</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            Register to join our upcoming webinars, field planting programs, and regional eco-seminars.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Event 1 -->
+          <div class="glass-card event-card reveal-on-scroll">
+            <div class="event-date-badge text-emerald">
+              <span class="day">18</span>
+              <span class="month">Jun</span>
+            </div>
+            <div class="event-body">
+              <span class="event-tag bg-emerald-light">Forestry Event</span>
+              <h3 class="event-title">Global Canopy Planting Drive</h3>
+              <p class="event-desc">
+                Join our regional coordinates for a hands-on community tree planting program. Tools and seedlings are provided.
+              </p>
+              <div class="event-meta">
+                <span>📍 Portland, Oregon (Ground site 4)</span>
+                <span>⏰ 09:00 AM PST</span>
+              </div>
+              <button class="btn btn-secondary w-full mt-4 event-register-action" data-interest="forestry">Register to Attend</button>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="glass-card event-card reveal-on-scroll delay-100">
+            <div class="event-date-badge text-blue">
+              <span class="day">25</span>
+              <span class="month">Jun</span>
+            </div>
+            <div class="event-body">
+              <span class="event-tag bg-blue-light">Water Outreach</span>
+              <h3 class="event-title">Clean Water Tech Demonstration</h3>
+              <p class="event-desc">
+                A live webinar introducing our solar-powered filtration pumps, describing auditing and local maintenance setups.
+              </p>
+              <div class="event-meta">
+                <span>📍 Online Webinar Broadcast</span>
+                <span>⏰ 04:00 PM EST</span>
+              </div>
+              <button class="btn btn-secondary w-full mt-4 event-register-action" data-interest="water">Register to Attend</button>
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="glass-card event-card reveal-on-scroll delay-200">
+            <div class="event-date-badge text-amber">
+              <span class="day">08</span>
+              <span class="month">Jul</span>
+            </div>
+            <div class="event-body">
+              <span class="event-tag bg-amber-light">Farming Workshop</span>
+              <h3 class="event-title">Permaculture Farming Workshop</h3>
+              <p class="event-desc">
+                Join local farming coaching programs to learn soil restoration and planting designs using zero chemicals.
+              </p>
+              <div class="event-meta">
+                <span>📍 Nairobi, Kenya Training Site</span>
+                <span>⏰ 10:00 AM EAT</span>
+              </div>
+              <button class="btn btn-secondary w-full mt-4 event-register-action" data-interest="agriculture">Register to Attend</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Stories Section -->
+    <section id="stories" class="stories-section bg-surface-overlay">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Real Voice Stories</span>
+          <h2 class="section-title">Impact Stories</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="testimonial-carousel-container reveal-on-scroll">
+          <div class="testimonial-slide-track">
+            <!-- Story 1 -->
+            <div class="testimonial-card active">
+              <div class="quote-icon">“</div>
+              <p class="testimonial-text">
+                "Our village spent three hours every day walking to fetch muddy water. With the installation of Demo NGO's solar pump, our children are healthy, school enrollment has doubled, and we have enough water for our gardens."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-details">
+                  <h4 class="author-name">Halima Balewa</h4>
+                  <p class="author-meta">Community Lead, Turkana Region</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Story 2 -->
+            <div class="testimonial-card">
+              <div class="quote-icon">“</div>
+              <p class="testimonial-text">
+                "The permaculture coaching taught me how to rotate crops and use organic compost. Even during the dry spells, our crops have survived. My family now has secure income and fresh food year-round."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-details">
+                  <h4 class="author-name">Joseph Mwangi</h4>
+                  <p class="author-meta">Organic Farmer, Machakos County</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-indicators">
+            <button class="indicator-btn active" data-slide="0" aria-label="Go to story 1"></button>
+            <button class="indicator-btn" data-slide="1" aria-label="Go to story 2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSR Partners Section -->
+    <section id="partners" class="partners-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">CSR Credibility</span>
+          <h2 class="section-title">Our Strategic Corporate Partners</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            We collaborate with climate-responsible corporations to fund large-scale projects, satisfying CSR targets and ecological certifications.
+          </p>
+        </div>
+
+        <div class="partners-logo-grid reveal-on-scroll">
+          <div class="partner-logo-item">
+            <svg class="partner-icon text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/><text x="4" y="22" font-size="2" fill="currentColor">EarthCorp</text></svg>
+            <span>EarthCorp Alliance</span>
+          </div>
+          <div class="partner-logo-item">
+            <svg class="partner-icon text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><text x="4" y="22" font-size="2" fill="currentColor">GreenEnergy</text></svg>
+            <span>GreenEnergy Ltd</span>
+          </div>
+          <div class="partner-logo-item">
+            <svg class="partner-icon text-amber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><text x="4" y="22" font-size="2" fill="currentColor">EcoStore</text></svg>
+            <span>EcoStore Global</span>
+          </div>
+          <div class="partner-logo-item">
+            <svg class="partner-icon text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V12m0 0l-4-4m4 4l4-4"/><text x="4" y="22" font-size="2" fill="currentColor">FutureInvest</text></svg>
+            <span>FutureInvest Eco</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Us Section -->
+    <section id="join" class="join-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-subtitle">Step Into Action</span>
+          <h2 class="section-title">Join Our Programs</h2>
+          <div class="section-line"></div>
+          <p class="section-description">
+            Choose a campaign area that speaks to you and register your involvement. We have paths for volunteers, advocates, and sponsors.
+          </p>
+        </div>
+
+        <div class="join-layout">
+          <!-- Ways to Get Involved Info -->
+          <div class="join-info-box reveal-on-scroll">
+            <div class="glass-card join-card-way">
+              <div class="join-way-icon text-emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="join-way-text">
+                <h3>Become a Volunteer</h3>
+                <p>Work on the ground planting forests, maintaining filters, or organizing education workshops in local communities.</p>
+              </div>
+            </div>
+
+            <div class="glass-card join-card-way mt-6">
+              <div class="join-way-icon text-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="join-way-text">
+                <h3>Corporate Partnerships</h3>
+                <p>Align your enterprise with certified green causes and carbon-offset campaigns to achieve ESG sustainability goals.</p>
+              </div>
+            </div>
+
+            <div class="glass-card join-card-way mt-6">
+              <div class="join-way-icon text-amber">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div class="join-way-text">
+                <h3>Advocate & Share</h3>
+                <p>Run micro-campaigns, distribute community material, or support our operations digitally from anywhere in the world.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Volunteer Application Form -->
+          <div class="join-form-box reveal-on-scroll delay-200">
+            <div class="glass-card join-form-card">
+              <h3 class="join-form-title">Join a Program</h3>
+              <form id="join-form">
+                <div class="form-group">
+                  <input type="text" id="join-name" name="name" required placeholder=" ">
+                  <label for="join-name">Full Name</label>
+                  <span class="err-msg">Name is required</span>
+                </div>
+
+                <div class="form-group">
+                  <input type="email" id="join-email" name="email" required placeholder=" ">
+                  <label for="join-email">Email Address</label>
+                  <span class="err-msg">Valid email is required</span>
+                </div>
+
+                <div class="form-group">
+                  <select id="join-interest" name="interest" required>
+                    <option value="" disabled selected hidden></option>
+                    <option value="forestry">Reforestation & Forestry</option>
+                    <option value="water">Clean Water Wells</option>
+                    <option value="agriculture">Sustainable Ag Support</option>
+                    <option value="outreach">Community Outreach & Events</option>
+                  </select>
+                  <label for="join-interest" class="select-label">Select Program of Interest</label>
+                  <span class="err-msg">Please choose a program</span>
+                </div>
+
+                <div class="form-group">
+                  <select id="join-commitment" name="commitment" required>
+                    <option value="" disabled selected hidden></option>
+                    <option value="volunteer">Volunteer (On-field Support)</option>
+                    <option value="advocate">Digital Advocate / Online</option>
+                    <option value="donor">Active Monthly Member</option>
+                    <option value="sponsor">Corporate Sponsor</option>
+                  </select>
+                  <label for="join-commitment" class="select-label">Select Engagement Level</label>
+                  <span class="err-msg">Please select an engagement level</span>
+                </div>
+
+                <div class="form-group">
+                  <textarea id="join-message" name="message" required placeholder=" " rows="3"></textarea>
+                  <label for="join-message">Why do you want to join this program?</label>
+                  <span class="err-msg">Please write a brief explanation</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-full pulse-effect mt-4">
+                  Submit Registration
+                  <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </form>
+
+              <!-- Success State overlay for Join Form -->
+              <div id="join-success" class="form-success-overlay">
+                <div class="success-icon-wrapper">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" class="checkmark-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <h3>Registration Received!</h3>
+                <p>Thank you for registering. Our coordinator team will review your application details and contact you within 48 hours.</p>
+                <button id="join-success-reset" class="btn btn-secondary mt-4">Register for another program</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal-on-scroll">
+            <span class="section-subtitle">Connect With Us</span>
+            <h2 class="section-title text-left">Let's Build a Better World Together</h2>
+            <p class="section-description text-left">
+              Have questions about our initiatives, how we allocate funds, or interested in volunteering? Drop us a message, and our coordination team will reach out.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <h4>Email Address</h4>
+                  <p>contact@demongo.org</p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <h4>Headquarters</h4>
+                  <p>Eco Initiative Center, Civil Lines, Bhandara, Maharashtra, India - 441904</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Glass Contact Form -->
+          <div class="contact-form-box reveal-on-scroll delay-200">
+            <div class="glass-card contact-form-card">
+              <form id="contact-form" autocomplete="on">
+                <div class="input-row">
+                  <div class="form-group">
+                    <input type="text" id="contact-name" name="name" required placeholder=" " autocomplete="name">
+                    <label for="contact-name">Full Name</label>
+                    <span class="err-msg">Name is required</span>
+                  </div>
+                  <div class="form-group">
+                    <input type="email" id="contact-email" name="email" required placeholder=" " autocomplete="email">
+                    <label for="contact-email">Email Address</label>
+                    <span class="err-msg">Valid email is required</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <input type="text" id="contact-subject" name="subject" required placeholder=" ">
+                  <label for="contact-subject">Subject</label>
+                  <span class="err-msg">Subject is required</span>
+                </div>
+
+                <div class="form-group">
+                  <textarea id="contact-message" name="message" required placeholder=" " rows="4"></textarea>
+                  <label for="contact-message">Message Details</label>
+                  <span class="err-msg">Please write your message details</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-full pulse-effect mt-4">
+                  Send Message
+                  <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </form>
+
+              <!-- Custom Success State Overlay -->
+              <div id="contact-success" class="form-success-overlay">
+                <div class="success-icon-wrapper">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" class="checkmark-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <h3>Message Sent Successfully!</h3>
+                <p>Thank you for reaching out. A community representative will respond to your email address within 24 hours.</p>
+                <button id="contact-success-reset" class="btn btn-secondary mt-4">Send another message</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Donation Modal Structure -->
+  <div id="donation-modal" class="modal-wrapper" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-close-backdrop"></div>
+    <div class="glass-card modal-container">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <!-- Step Progress Header -->
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title-text">Secure Donation</h2>
+        <div class="modal-step-tracker">
+          <div class="step-dot active" data-step="1" title="Select Amount"></div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="2" title="Details"></div>
+          <div class="step-line"></div>
+          <div class="step-dot" data-step="3" title="Payment"></div>
+        </div>
+      </div>
+
+      <div class="modal-body-content">
+        <!-- Step 1: Select Amount -->
+        <div class="modal-step-pane active" id="modal-pane-1">
+          <h3 class="pane-title">Select Donation Amount</h3>
+          <div class="amount-grid">
+            <button class="amount-option-btn" data-value="500">₹500</button>
+            <button class="amount-option-btn" data-value="1000">₹1,000</button>
+            <button class="amount-option-btn active" data-value="2500">₹2,500</button>
+            <button class="amount-option-btn" data-value="5000">₹5,000</button>
+            <button class="amount-option-btn" data-value="10000">₹10,000</button>
+            <div class="custom-amount-input-group">
+              <span class="currency-symbol">₹</span>
+              <input type="number" id="custom-donation-amount" placeholder="Custom" min="5" step="1" aria-label="Custom donation amount">
+            </div>
+          </div>
+          
+          <div class="recurring-option mt-6">
+            <label class="checkbox-container">
+              <input type="checkbox" id="recurring-checkbox">
+              <span class="checkmark"></span>
+              Make this a monthly recurring donation
+            </label>
+          </div>
+
+          <div class="modal-actions-bar mt-6">
+            <button class="btn btn-primary w-full next-step-btn" data-next="2">Continue to Details</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Personal Details -->
+        <div class="modal-step-pane" id="modal-pane-2">
+          <h3 class="pane-title">Your Details</h3>
+          <div class="form-group mt-4">
+            <input type="text" id="donor-name" required placeholder=" " autocomplete="name">
+            <label for="donor-name">Full Name</label>
+            <span class="pane-error-msg" id="donor-name-error">Name is required</span>
+          </div>
+          <div class="form-group mt-4">
+            <input type="email" id="donor-email" required placeholder=" " autocomplete="email">
+            <label for="donor-email">Email Address</label>
+            <span class="pane-error-msg" id="donor-email-error">Enter a valid email address</span>
+          </div>
+
+          <div class="modal-actions-bar mt-6 flex-between">
+            <button class="btn btn-secondary prev-step-btn" data-prev="1">Back</button>
+            <button class="btn btn-primary next-step-btn" id="donor-details-next" data-next="3">Continue to Payment</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Payment Simulation -->
+        <div class="modal-step-pane" id="modal-pane-3">
+          <h3 class="pane-title">Payment Information</h3>
+          
+          <div class="form-group mt-4">
+            <input type="text" id="cc-number" required placeholder=" " maxlength="19" autocomplete="cc-number">
+            <label for="cc-number">Card Number</label>
+            <span class="pane-error-msg" id="cc-number-error">Enter a valid 16-digit card number</span>
+          </div>
+
+          <div class="input-row mt-4">
+            <div class="form-group">
+              <input type="text" id="cc-expiry" required placeholder=" " maxlength="5" autocomplete="cc-exp">
+              <label for="cc-expiry">Expiry (MM/YY)</label>
+              <span class="pane-error-msg" id="cc-expiry-error">Invalid expiry</span>
+            </div>
+            <div class="form-group">
+              <input type="password" id="cc-cvv" required placeholder=" " maxlength="4" autocomplete="cc-csc">
+              <label for="cc-cvv">CVV</label>
+              <span class="pane-error-msg" id="cc-cvv-error">Invalid CVV</span>
+            </div>
+          </div>
+
+          <div class="modal-actions-bar mt-6 flex-between">
+            <button class="btn btn-secondary prev-step-btn" data-prev="2">Back</button>
+            <button class="btn btn-primary" id="confirm-donation-btn">Complete Donation of <span id="checkout-amount-display">₹2,500</span></button>
+          </div>
+        </div>
+
+        <!-- Step 4: Success State (Confetti & Thank you) -->
+        <div class="modal-step-pane success-pane" id="modal-pane-success">
+          <canvas id="confetti-canvas"></canvas>
+          <div class="success-icon-wrapper pulse-anim">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" class="checkmark-icon"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 class="success-title">Thank You, <span id="success-donor-name">Donor</span>!</h3>
+          <p class="success-desc">
+            Your generous contribution of <span id="success-amount-display">₹2,500</span> has been received successfully. A receipt and project tracking link have been sent to <span id="success-donor-email">your email</span>.
+          </p>
+          <p class="success-subtext">You are officially an active member of our global ecological support force.</p>
+          <button class="btn btn-primary mt-6 w-full" id="close-success-modal-btn">Return to Website</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="#" class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span class="logo-text">Demo<span> NGO</span></span>
+        </a>
+        <p class="footer-desc">
+          Restoring environmental balance, nurturing ecosystems, and securing prosperous futures for rural communities across the globe.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">Our Mission</a></li>
+          <li><a href="#transparency">Transparency</a></li>
+          <li><a href="#projects">Campaigns</a></li>
+          <li><a href="#events">Outreach Events</a></li>
+          <li><a href="#join">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+        <p>Subscribe to receive quarterly field updates, project reports, and ecology news.</p>
+        <form id="newsletter-form" class="newsletter-form-container">
+          <div class="newsletter-group">
+            <input type="email" id="newsletter-email" required placeholder="Enter your email" aria-label="Newsletter email address" autocomplete="email">
+            <button type="submit" aria-label="Subscribe to newsletter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+          <span id="newsletter-msg" class="newsletter-msg"></span>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Demo NGO. All rights reserved. Demo NGO is a registered 501(c)(3) organization.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
